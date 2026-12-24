@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shkel n'Drip është dyqan rrobash online: bluza, këmisha, hoodie, xhaketa, atlete dhe aksesorë. Dërgesa falas mbi 50 €.">
+    <title>Shkel n'Drip | Dyqan rrobash në Prishtinë</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#content">Kalo te përmbajtja</a>
+
+    <header id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Shkel n'Drip, ballina">
+            </a>
+            <button type="button" class="menu-button" id="menuButton" aria-controls="mainNav" aria-expanded="false">Menyja</button>
+            <nav id="mainNav">
+                <a class="active" href="index.html">Ballina</a>
+                <a href="produktet.html">Produktet</a>
+                <a href="rreth-nesh.html">Rreth nesh</a>
+                <a href="kontakti.html">Kontakti</a>
+                <a class="cart-link" href="shporta.html">Shporta <span class="cart-count" id="cartCount">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content" class="home">
+        <section class="hero">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1729487151777-b4be9098ecbb?w=2000&amp;h=1100&amp;fit=crop&amp;q=80" alt="Pallto dhe xhaketa të varura në një dyqan me mure betoni">
+            <div class="hero-shade"></div>
+            <!-- Pikat që rrjedhin nga header-i: vetëm dekorim, stilizohen në styles.css -->
+            <div class="drips">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="hero-text">
+                <h1>Shkel fort.<br>Vishu me drip.</h1>
+                <p>36 modele në 9 ngjyra, për çdo ditë, me dërgesë në të gjithë Kosovën.</p>
+                <a class="button button-light" href="produktet.html">Shiko produktet</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Kategoritë</h2>
+            <!-- Kategoritë krijohen me JavaScript në scripts/home.js -->
+            <div class="category-list" id="categoryList"></div>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2>Të zgjedhurat e javës</h2>
+                <a href="produktet.html">Shiko të gjitha produktet</a>
+            </div>
+            <!-- Produktet krijohen me JavaScript në scripts/home.js -->
+            <div class="product-list" id="featuredList"></div>
+        </section>
+
+        <section class="sale">
+            <div class="sale-head">
+                <div>
+                    <h2>Zbritjet e dimrit</h2>
+                    <p><strong id="saleCount">0 produkte</strong> janë me çmim të ulur. Shto kodin <mark>DRIP10</mark> në shportë për 10% zbritje shtesë.</p>
+                    <p><small>Një kod për porosi.</small></p>
+                </div>
+                <button type="button" class="button button-light" id="saleButton">Shfaq çmimet e ulura</button>
+            </div>
+            <div class="sale-details" id="saleDetails">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Produkti</th>
+                            <th>Çmimi i vjetër</th>
+                            <th>Çmimi i ri</th>
+                        </tr>
+                    </thead>
+                    <tbody id="saleTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Si porositet</h2>
+            <ol class="steps">
+                <li><h3>Zgjidh</h3><p>Gjej produktin dhe zgjidh madhësinë tënde.</p></li>
+                <li><h3>Porosit</h3><p>Plotëso adresën në shportë. Nuk duhet llogari.</p></li>
+                <li><h3>Paguaj në derë</h3><p>Paguan me para në dorë kur të arrijë pakoja.</p></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <section>
+                <h2>Shkel n'Drip</h2>
+                <p>Dyqan rrobash në Prishtinë dhe online.</p>
+            </section>
+            <section>
+                <h2>Lidhje</h2>
+                <ul>
+                    <li><a href="produktet.html">Të gjitha produktet</a></li>
+                    <li><a href="rreth-nesh.html#pyetjet">Pyetjet e shpeshta</a></li>
+                    <li><a href="kontakti.html">Na kontaktoni</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>Merr lajmet e para</h2>
+                <form id="newsletterForm">
+                    <label for="newsletterEmail">Adresa e email-it:</label>
+                    <div class="newsletter-row">
+                        <input type="email" id="newsletterEmail" name="newsletterEmail" required>
+                        <button type="submit" class="button button-light">Abonohu</button>
+                    </div>
+                    <p class="form-message" id="newsletterMessage"></p>
+                </form>
+            </section>
+        </div>
+        <p class="copyright"><small>&copy; <span id="currentYear">2026</span> Shkel n'Drip. Projekt studentor, FIEK.</small></p>
+    </footer>
+
+    <p id="notice"></p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/products.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/home.js"></script>
+</body>
+</html>
