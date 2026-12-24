@@ -7,10 +7,10 @@ Mentorët: Prof. Ass. Dr. Dhuratë Hyseni, Ass. MSc. Ariana Kadriu
 | Anëtari | Roli | Pjesa | Branch |
 |---|---|---|---|
 | Shpetim Rexha | Team Lead | Ballina, stilet e përbashkëta, `main.js`, review dhe merge | `feature/ballina` |
-| Korab | Anëtar | Shporta dhe forma e porosisë | `feature/shporta` |
-| Labinot | Anëtar | Faqja Produktet në React | `feature/react-produktet` |
-| Erita | Anëtare | Produktet, kërkimi dhe filtrat | `feature/produktet` |
-| Ersa | Anëtare | Kontakti dhe Rreth nesh | `feature/kontakti`, `feature/rreth-nesh` |
+| Korab Berisha | Anëtar | Shporta dhe forma e porosisë | `feature/shporta` |
+| Labinot Selmani | Anëtar | Faqja Produktet në React | `feature/react-produktet` |
+| Erita Hasanaj | Anëtare | Produktet, kërkimi dhe filtrat | `feature/produktet` |
+| Ersa Avdijaj | Anëtare | Kontakti dhe Rreth nesh | `feature/kontakti`, `feature/rreth-nesh` |
 
 - GitHub Projects: https://github.com/users/shpetimrexha/projects/2
 - Pull requests: https://github.com/shpetimrexha/shkel-ndrip/pulls
