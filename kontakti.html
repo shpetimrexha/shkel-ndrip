@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Na shkruaj për porosi, madhësi ose kthim. Shiko adresën dhe orarin e dyqanit Shkel n'Drip në Prishtinë.">
+    <title>Kontakti | Shkel n'Drip</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#content">Kalo te përmbajtja</a>
+
+    <header id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Shkel n'Drip, ballina">
+            </a>
+            <button type="button" class="menu-button" id="menuButton" aria-controls="mainNav" aria-expanded="false">Menyja</button>
+            <nav id="mainNav">
+                <a href="index.html">Ballina</a>
+                <a href="produktet.html">Produktet</a>
+                <a href="rreth-nesh.html">Rreth nesh</a>
+                <a class="active" href="kontakti.html">Kontakti</a>
+                <a class="cart-link" href="shporta.html">Shporta <span class="cart-count" id="cartCount">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <h1>Na kontaktoni</h1>
+        <div class="two-columns">
+            <section>
+                <h2>Dërgo një mesazh</h2>
+                <p>Për pyetje rreth porosisë, madhësisë ose kthimit. Fushat me * janë të detyrueshme.</p>
+                <form id="contactForm">
+                    <div class="field">
+                        <label for="name">Emri dhe mbiemri: *</label>
+                        <input type="text" id="name" name="name" maxlength="50">
+                        <p class="field-error" id="nameError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="email">Adresa e email-it: *</label>
+                        <input type="email" id="email" name="email" maxlength="60">
+                        <p class="field-error" id="emailError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="subject">Tema: *</label>
+                        <select id="subject" name="subject">
+                            <option value="">Zgjidhni temën</option>
+                            <option value="Porosia">Porosia</option>
+                            <option value="Madhësia">Madhësia</option>
+                            <option value="Kthimi">Kthimi</option>
+                            <option value="Tjetër">Tjetër</option>
+                        </select>
+                        <p class="field-error" id="subjectError"></p>
+                    </div>
+                    <div class="field">
+                        <label for="message">Mesazhi: *</label>
+                        <textarea id="message" name="message" rows="6" maxlength="300"></textarea>
+                        <p><small id="messageCount">0 nga 300 karaktere</small></p>
+                        <p class="field-error" id="messageError"></p>
+                    </div>
+                    <button type="submit" class="button">Dërgo mesazhin</button>
+                    <p class="form-message" id="formMessage"></p>
+                </form>
+            </section>
+
+            <aside>
+                <h2>Dyqani</h2>
+                <p id="openStatus"></p>
+                <p>
+                    Sheshi Nëna Terezë<br>
+                    10000 Prishtinë
+                </p>
+                <p>
+                    <a href="tel:+38344000000">+383 44 000 000</a><br>
+                    <a href="mailto:shkelndrip@example.com">shkelndrip@example.com</a>
+                </p>
+                <h3>Orari</h3>
+                <table>
+                    <thead>
+                        <tr><th>Dita</th><th>Orari</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>E hënë – e premte</td><td>10:00–20:00</td></tr>
+                        <tr><td>E shtunë</td><td>10:00–18:00</td></tr>
+                        <tr><td>E diel</td><td>Mbyllur</td></tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <section>
+                <h2>Shkel n'Drip</h2>
+                <p>Dyqan rrobash në Prishtinë dhe online.</p>
+            </section>
+            <section>
+                <h2>Lidhje</h2>
+                <ul>
+                    <li><a href="produktet.html">Të gjitha produktet</a></li>
+                    <li><a href="rreth-nesh.html#pyetjet">Pyetjet e shpeshta</a></li>
+                    <li><a href="kontakti.html">Na kontaktoni</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>Merr lajmet e para</h2>
+                <form id="newsletterForm">
+                    <label for="newsletterEmail">Adresa e email-it:</label>
+                    <div class="newsletter-row">
+                        <input type="email" id="newsletterEmail" name="newsletterEmail" required>
+                        <button type="submit" class="button button-light">Abonohu</button>
+                    </div>
+                    <p class="form-message" id="newsletterMessage"></p>
+                </form>
+            </section>
+        </div>
+        <p class="copyright"><small>&copy; <span id="currentYear">2026</span> Shkel n'Drip. Projekt studentor, FIEK.</small></p>
+    </footer>
+
+    <p id="notice"></p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/products.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/kontakti.js"></script>
+</body>
+</html>
