@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shiko bluza, hoodie, xhaketa, pantallona, atlete dhe aksesorë nga Shkel n'Drip. Kërko sipas emrit, kategorisë, ngjyrës ose çmimit.">
+    <title>Produktet | Shkel n'Drip</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#content">Kalo te përmbajtja</a>
+
+    <header id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Shkel n'Drip, ballina">
+            </a>
+            <button type="button" class="menu-button" id="menuButton" aria-controls="mainNav" aria-expanded="false">Menyja</button>
+            <nav id="mainNav">
+                <a href="index.html">Ballina</a>
+                <a class="active" href="produktet.html">Produktet</a>
+                <a href="rreth-nesh.html">Rreth nesh</a>
+                <a href="kontakti.html">Kontakti</a>
+                <a class="cart-link" href="shporta.html">Shporta <span class="cart-count" id="cartCount">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section>
+            <h1>Produktet</h1>
+            <form class="filters" id="filterForm">
+                <div>
+                    <label for="search">Kërko:</label>
+                    <input type="text" id="search" name="search" maxlength="40" placeholder="p.sh. hoodie">
+                </div>
+                <div>
+                    <label for="category">Kategoria:</label>
+                    <select id="category" name="category">
+                        <option value="">Të gjitha</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="color">Ngjyra:</label>
+                    <select id="color" name="color">
+                        <option value="">Të gjitha</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="price">Çmimi:</label>
+                    <select id="price" name="price">
+                        <option value="">Çdo çmim</option>
+                        <option value="low">Deri në 30 €</option>
+                        <option value="middle">30 € deri 60 €</option>
+                        <option value="high">Mbi 60 €</option>
+                    </select>
+                </div>
+                <div class="filter-check">
+                    <input type="checkbox" id="onlySale" name="onlySale" value="yes">
+                    <label for="onlySale">Vetëm me zbritje</label>
+                </div>
+                <button type="button" class="button button-outline" id="clearFilters">Pastro filtrat</button>
+            </form>
+            <p id="resultCount"></p>
+            <!-- Produktet krijohen me JavaScript në scripts/produktet.js -->
+            <div class="product-list" id="productList"></div>
+        </section>
+
+        <div class="two-columns">
+            <section id="madhesite">
+                <h2>Tabela e madhësive</h2>
+                <p>Matjet janë në centimetra. Kliko një rresht për ta shënuar madhësinë tënde.</p>
+                <div class="table-box">
+                    <table id="sizeTable">
+                        <thead>
+                            <tr>
+                                <th>Madhësia</th>
+                                <th>Gjoksi</th>
+                                <th>Beli</th>
+                                <th>Gjatësia e trupit</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>S</td><td>88–94</td><td>74–80</td><td>165–172</td></tr>
+                            <tr><td>M</td><td>95–101</td><td>81–87</td><td>171–178</td></tr>
+                            <tr><td>L</td><td>102–108</td><td>88–94</td><td>177–184</td></tr>
+                            <tr><td>XL</td><td>109–116</td><td>95–102</td><td>183–190</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <aside>
+                <h2>Mes dy madhësive?</h2>
+                <p>Merr <em>më të madhen</em> për hoodie dhe xhaketa, dhe më të voglën për bluza.</p>
+                <p>Ende nuk je i sigurt? <a href="kontakti.html">Na shkruaj për këshillë</a>.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <section>
+                <h2>Shkel n'Drip</h2>
+                <p>Dyqan rrobash në Prishtinë dhe online.</p>
+            </section>
+            <section>
+                <h2>Lidhje</h2>
+                <ul>
+                    <li><a href="produktet.html">Të gjitha produktet</a></li>
+                    <li><a href="rreth-nesh.html#pyetjet">Pyetjet e shpeshta</a></li>
+                    <li><a href="kontakti.html">Na kontaktoni</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>Merr lajmet e para</h2>
+                <form id="newsletterForm">
+                    <label for="newsletterEmail">Adresa e email-it:</label>
+                    <div class="newsletter-row">
+                        <input type="email" id="newsletterEmail" name="newsletterEmail" required>
+                        <button type="submit" class="button button-light">Abonohu</button>
+                    </div>
+                    <p class="form-message" id="newsletterMessage"></p>
+                </form>
+            </section>
+        </div>
+        <p class="copyright"><small>&copy; <span id="currentYear">2026</span> Shkel n'Drip. Projekt studentor, FIEK.</small></p>
+    </footer>
+
+    <p id="notice"></p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/products.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/produktet.js"></script>
+</body>
+</html>
