@@ -1,0 +1,19 @@
+/* Stilet globale: vetëm ngjyrat dhe fontet e markës. Pjesa tjetër vjen nga Bootstrap. */
+
+body {
+    font-family: Verdana, Arial, sans-serif;
+    color: #2b3130;
+}
+
+h1, h2, h3 {
+    font-family: "Arial Black", Arial, sans-serif;
+    color: #1d2322;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #d9703f;
+    outline-offset: 3px;
+}

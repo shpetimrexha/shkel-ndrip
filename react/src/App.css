@@ -1,0 +1,42 @@
+/* Stilet e faqes Produktet */
+
+.site-header,
+.site-footer {
+    background-color: #1d2322;
+}
+
+.site-header img {
+    height: 52px;
+}
+
+.product-card {
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(29, 35, 34, 0.16);
+}
+
+.product-image {
+    height: 340px;
+    object-fit: cover;
+}
+
+.sale-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+.cart-box {
+    background-color: #e4f0ee;
+    border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-card {
+        transition: none;
+    }
+}
